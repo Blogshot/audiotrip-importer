@@ -27,5 +27,8 @@
       "copyViaMTP.ps1"
     ],
     "productName": "AudioTrip-Importer"
+  },
+  "overrides": {
+    "tar": "^8.1.9"
   }
 }

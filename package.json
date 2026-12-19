@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "electron": "^42.11.16",
-    "electron-builder": "^22.7.0"
+    "electron-builder": "^26.18.0"
   },
   "scripts": {
     "start": "electron .",
@@ -27,5 +27,8 @@
       "copyViaMTP.ps1"
     ],
     "productName": "AudioTrip-Importer"
+  },
+  "overrides": {
+    "tar": "^8.1.9"
   }
 }
